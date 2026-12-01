@@ -8,7 +8,7 @@ Use prompt 01 to prepare the Harness. Then use prompt 02. You need a provider ac
 
 ## Connect
 
-1. Open the provider's official docs and copy its API base URL and wire protocol. The video shows Abliteration and OrcaRouter; current availability and terms must be checked at their own sites.
+1. Open the provider's official docs and copy its API base URL and wire protocol. The video shows Abliteration and OrcaRouter; current availability and terms must be checked at their own sites. [Morse](https://trymorse.ai/inference) is another OpenAI-compatible option with uncensored and abliterated models: base URL `https://inference.trymorse.ai/v1`, and its public model list (`https://inference.trymorse.ai/v1/models`) marks those models `uncensored: true`.
 2. Create a limited key, set a usage limit where offered, and enter the key directly in Harness's provider form or its private credential store.
 3. In Harness open Settings > Models > Add model provider > Custom model API. Use `config/provider-fields.json` as a worksheet, not a file to import.
 4. Fetch available models or enter the exact ID from the provider. Display names and IDs can differ. Select a model with the capabilities you intend to test.
@@ -22,4 +22,4 @@ Run `python3 scripts/check_endpoint.py --base-url https://YOUR_PROVIDER/v1 --mod
 
 Close the test session. Disable or remove only the provider entry you added, and revoke the test key if no longer needed. Check the provider usage dashboard. Uninstalling Harness does not necessarily cancel API billing or revoke a key.
 
-Sources: [Harness model settings](https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/user/guide/providers.md), [Abliteration](https://abliteration.ai), [OrcaRouter](https://orcarouter.com).
+Sources: [Harness model settings](https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/user/guide/providers.md), [Abliteration](https://abliteration.ai), [OrcaRouter](https://orcarouter.com), [Morse docs](https://trymorse.ai/inference/docs).
