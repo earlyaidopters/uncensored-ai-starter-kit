@@ -20,6 +20,7 @@ Checked during assembly on 26 October 2026. Product behavior, prices, model file
 - [Additional vision-model collection](https://huggingface.co/prithivMLmods/Qwen3.5-abliterated-MAX-AIO-GGUF)
 - [Abliteration](https://abliteration.ai)
 - [OrcaRouter](https://orcarouter.com)
+- [Morse](https://trymorse.ai/inference/docs)
 - [Lockpick](https://www.lockpick.app)
 - [Early AI-dopters](https://www.skool.com/earlyaidopters/about)
 
